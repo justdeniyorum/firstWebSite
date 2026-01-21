@@ -1,0 +1,49 @@
+html {
+    font-size: 22px; 
+}
+body.home-page{
+    background-color:rosybrown;
+}
+
+.home-page h1 {
+    color: rgb(194, 54, 94);
+    text-align: left;
+    margin-bottom: 20px;
+}
+.home-page h2{
+    color: rgb(189, 34, 99);
+    border:cornflowerblue ;
+    font-size: 40px;
+}
+
+.home-page p{
+    color: rgb(91, 17, 89);
+
+    font-size: 1rem;
+    margin: 10px 0;
+}
+
+body.about-page{
+    background-color: rgba(17, 152, 109, 0.612);
+    padding: 0px;
+}
+.about-page h1{
+    color: rgb(224, 232, 232);
+    font-size: 40px;
+    margin-bottom: px;
+}
+.about-page ul{
+    color: brown;
+    font-size: 30px;
+}
+a{
+    color:rgb(10, 209, 239)
+}
+a:visited{
+    color: lightgray;
+}
+hr{
+    border: none;
+    height: 5px;
+    background-color:midnightblue;
+}
